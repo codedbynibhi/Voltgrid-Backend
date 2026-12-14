@@ -3,7 +3,7 @@
 EV charging reservation app: Java + JDBC + MySQL, terminal menu. Packages: `exception, model, pricing, db, service, util, cli, demo`.
 
 ## Run (terminal version)
-1. Install JDK 11+ and MySQL (running). The MySQL Connector/J jar (mysql-connector-j-26.10.0.jar) is already in `lib/`.
+1. Install JDK 11+ and MySQL (running). The MySQL Connector/J jar (mysql-connector-j-26.10.0.jar) is already in `lib/` .
 2. If your MySQL root has a password, type it in `config.properties`. The database is created automatically.
 3. Run `run.bat` (Windows) or `./run.sh`. Answer `y` to load demo data.
 4. Log in: `demo@voltgrid.com` / `demo123` (driver) or `admin@voltgrid.com` / `admin123` (admin).
