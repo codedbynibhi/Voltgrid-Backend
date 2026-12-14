@@ -16,7 +16,7 @@ EV charging reservation app: Java + JDBC + MySQL, terminal menu. Packages: `exce
 - Lambdas/streams reports, generics, collections (PriorityQueue, Deque, ListIterator...), file handling
   (CSV export/import, StreamTokenizer price file, byte-stream backup, text receipts), threads (charging, producer-consumer)
 - Payments (demo gateway, no real money): top-up by UPI or card (UPI format check, card Luhn + expiry + CVV check, card numbers never stored),
-  declined payments are recorded, pay-later for UNPAID sessions, promo codes (WELCOME10, FLAT50, GREEN5) and Silver/Gold tier discounts (lambdas),
+  declined payments are recorded, pay-later for unpaid sessions, promo codes (WELCOME10, FLAT50, GREEN5) and Silver/Gold tier discounts (lambdas),
   admin refunds, payments report and export. Every payment writes a CSV receipt to `receipts/payment_<number>.csv`.
   Demo cards: 4242 4242 4242 4242 works, 4000 0000 0000 0002 is declined; UPI ids starting with `fail` are declined.
 - Sample files for the admin import options are in `data/`
